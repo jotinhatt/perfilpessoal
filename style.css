@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+  }
+  
+  .profile-card {
+    background: #fff;
+    width: 320px;
+    padding: 24px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  
+  .profile-card img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #667eea;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-bottom: 16px;
+  }
+  
+  .profile-card h1 {
+    font-size: 22px;
+  }
+  
+  .profile-card h2 {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 12px;
+  }
+  
+  .profile-card p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  
+  .links {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  .btn {
+    text-decoration: none;
+    padding: 10px 16px;
+    background: #667eea;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: #5563c1;
+    transform: translateY(-2px);
+  }
+  
+  .btn-contato {
+    display: inline-block;
+    background: transparent;
+    color: #667eea;
+    border: 2px solid #667eea;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .btn-contato:hover {
+    background: #667eea;
+    color: #fff;
+  }
+  
